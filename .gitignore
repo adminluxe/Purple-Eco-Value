@@ -1,0 +1,14 @@
+# Secrets / configs locales
+.env
+*.env
+*.key
+*.pem
+*.p12
+*.agekey
+# Coffres & exports
+*_vault/
+*.tar.gz.age
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
